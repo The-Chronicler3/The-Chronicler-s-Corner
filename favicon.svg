@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+  <rect
+    x="0"
+    y="0"
+    width="64"
+    height="64"
+    rx="8"
+    fill="#3b2417"
+  />
+
+  <g fill="#d4af37">
+
+    <!-- Quill feather -->
+    <path d="
+      M44 12
+      C28 15,18 29,20 44
+      C29 38,37 29,44 12
+      Z
+    "/>
+
+    <path d="
+      M44 12
+      C35 20,29 31,24 46
+    "
+    fill="none"
+    stroke="#f1d26b"
+    stroke-width="2"/>
+
+    <!-- Quill shaft -->
+    <line
+      x1="24"
+      y1="46"
+      x2="14"
+      y2="56"
+      stroke="#d4af37"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+
+  </g>
+
+</svg>

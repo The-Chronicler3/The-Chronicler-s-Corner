@@ -1,17 +1,186 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chronicler's Corner</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chronicler's Corner</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Quicksand:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background: #f6f0e5;
+    color: #4a3b2a;
+    font-family: 'Quicksand', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 280px;
+    background: #e8ddca;
+    border-right: 3px solid #c9b89c;
+    padding: 2rem;
+    position: fixed;
+    height: 100vh;
+}
+
+.site-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.tagline {
+    font-style: italic;
+    margin-bottom: 2rem;
+    color: #6a5744;
+}
+
+.nav-links {
+    list-style: none;
+}
+
+.nav-links li {
+    margin: 1rem 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #5d4330;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #8b5a2b;
+    padding-left: 8px;
+}
+
+/* Main */
+.main-content {
+    margin-left: 280px;
+    padding: 3rem;
+    width: 100%;
+}
+
+.welcome-box,
+.updates-box,
+.schedule-box {
+    background: #fffaf2;
+    border: 2px solid #d7c6aa;
+    border-radius: 15px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.08);
+}
+
+h1, h2 {
+    font-family: 'Cinzel', serif;
+    color: #5c3f29;
+    margin-bottom: 1rem;
+}
+
+.schedule-list {
+    list-style: none;
+}
+
+.schedule-list li {
+    padding: .5rem 0;
+    border-bottom: 1px dashed #c9b89c;
+}
+
+.notice {
+    color: #806246;
+    font-style: italic;
+    margin-top: 1rem;
+}
+
+footer {
+    text-align: center;
+    margin-top: 3rem;
+    color: #766450;
+}
+</style>
 </head>
+
 <body>
 
-    <h1>Chronicler's Corner</h1>
+<aside class="sidebar">
+    <div class="site-title">Chronicler's Corner</div>
 
-    <p>
-        The archives are under construction.
-    </p>
+    <div class="tagline">
+        Tales, worlds, and wandering thoughts.
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="stories.html">📖 Stories</a></li>
+        <li><a href="characters.html">🪶 Characters</a></li>
+        <li><a href="worldbuilding.html">🗺️ Worldbuilding</a></li>
+        <li><a href="blog.html">☕ Blog</a></li>
+        <li><a href="archive.html">📚 Archive</a></li>
+        <li><a href="about.html">⭐ About</a></li>
+        <li><a href="contact.html">✉️ Contact</a></li>
+    </ul>
+</aside>
+
+<main class="main-content">
+
+    <section class="welcome-box">
+        <h1>Welcome to Chronicler's Corner</h1>
+
+        <p>
+            Pull up a chair by the hearth and stay awhile.
+            Here you'll find stories in progress, worldbuilding notes,
+            character spotlights, and updates on everything currently being written.
+        </p>
+    </section>
+
+    <section class="updates-box">
+        <h2>Latest Updates</h2>
+
+        <p>
+            <strong>December 15</strong> - Began outlining Chapter 12.
+        </p>
+
+        <p>
+            <strong>December 10</strong> - Added character profiles for the
+            Silver Court.
+        </p>
+
+        <p>
+            <strong>December 5</strong> - Uploaded new world map sketches.
+        </p>
+    </section>
+
+    <section class="schedule-box">
+        <h2>Tentative Posting Schedule</h2>
+
+        <ul class="schedule-list">
+            <li>Monday - Writing Progress Update</li>
+            <li>Wednesday - Character Spotlight</li>
+            <li>Friday - New Chapter Release</li>
+            <li>Weekend - Worldbuilding Notes</li>
+        </ul>
+
+        <p class="notice">
+            Schedule may shift depending on real life, inspiration,
+            and the occasional dragon attack.
+        </p>
+    </section>
+
+    <footer>
+        © 2026 Chronicler's Corner
+    </footer>
+
+</main>
 
 </body>
 </html>

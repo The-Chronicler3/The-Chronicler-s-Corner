@@ -6,20 +6,250 @@
 
 <title>Chronicler's Corner</title>
 
-<link rel="icon" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
 
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600&display=swap"
-rel="stylesheet">
+<style>
 
-<link rel="stylesheet" href="style.css">
+:root{
+    --wood-dark:#3b2418;
+    --wood-mid:#5b3924;
+    --wood-light:#71482d;
+
+    --paper-light:#f4e6bf;
+    --paper-dark:#ead39d;
+
+    --ink:#3d2b1f;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:var(--wood-dark);
+    font-family:'Crimson Text', serif;
+}
+
+/* ======================================
+   DESKTOP LAYOUT
+====================================== */
+
+.layout{
+
+    display:grid;
+
+    grid-template-columns:
+        250px
+        minmax(0,900px)
+        150px;
+
+    justify-content:center;
+
+    min-height:100vh;
+}
+
+/* ======================================
+   LEFT WOOD BOOKSHELF
+====================================== */
+
+.sidebar{
+
+    padding:25px;
+
+    background:
+    repeating-linear-gradient(
+        90deg,
+        var(--wood-dark),
+        var(--wood-mid) 10px,
+        var(--wood-light) 20px
+    );
+
+    border-right:4px solid #24140d;
+
+    color:#f0e0bd;
+}
+
+.sidebar h1{
+    font-family:'Cinzel', serif;
+    text-align:center;
+    margin-top:0;
+}
+
+.tagline{
+    text-align:center;
+    font-style:italic;
+    margin-bottom:20px;
+}
+
+.flourish{
+    text-align:center;
+    font-size:1.2rem;
+    margin-bottom:20px;
+}
+
+/* ======================================
+   BOOK LINKS
+====================================== */
+
+.book{
+
+    display:block;
+
+    padding:12px;
+
+    margin-bottom:12px;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:bold;
+
+    border-radius:4px;
+
+    transition:.25s;
+
+    box-shadow:
+    inset -5px 0 rgba(0,0,0,.25),
+    2px 3px 8px rgba(0,0,0,.35);
+}
+
+.book:hover{
+    transform:translateX(6px);
+}
+
+.blue{background:#46648a;}
+.green{background:#4e6e49;}
+.red{background:#874646;}
+.gold{background:#9b7b39;}
+.brown{background:#77553a;}
+.purple{background:#6a4b82;}
+
+/* ======================================
+   CENTER PARCHMENT
+====================================== */
+
+.parchment{
+
+    background:
+    linear-gradient(
+        180deg,
+        var(--paper-light),
+        var(--paper-dark)
+    );
+
+    color:var(--ink);
+
+    padding:50px;
+
+    box-shadow:
+    0 0 30px rgba(0,0,0,.3);
+}
+
+.parchment h1,
+.parchment h2{
+    font-family:'Cinzel', serif;
+}
+
+.intro{
+
+    font-size:1.2rem;
+
+    line-height:1.7;
+}
+
+.divider{
+
+    text-align:center;
+
+    margin:30px 0;
+
+    color:#8a6733;
+
+    font-size:1.4rem;
+}
+
+.section{
+
+    background:
+    rgba(255,255,255,.18);
+
+    border:1px solid #c9ab6e;
+
+    border-radius:8px;
+
+    padding:20px;
+
+    margin-top:25px;
+}
+
+.section ul{
+    padding-left:20px;
+}
+
+.footer{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    font-style:italic;
+}
+
+/* ======================================
+   RIGHT WOOD PANEL
+====================================== */
+
+.right-panel{
+
+    background:
+    repeating-linear-gradient(
+        90deg,
+        var(--wood-dark),
+        var(--wood-mid) 10px,
+        var(--wood-light) 20px
+    );
+
+    border-left:4px solid #24140d;
+}
+
+/* ======================================
+   MOBILE
+====================================== */
+
+@media (max-width:900px){
+
+    .layout{
+
+        display:block;
+    }
+
+    .right-panel{
+        display:none;
+    }
+
+    .sidebar{
+
+        border-right:none;
+
+        border-bottom:4px solid #24140d;
+    }
+
+    .parchment{
+
+        padding:25px;
+    }
+
+}
+
+</style>
 
 </head>
 
 <body>
 
-<div class="wrapper">
-
-    <!-- LEFT BOOKSHELF -->
+<div class="layout">
 
     <aside class="sidebar">
 
@@ -29,56 +259,75 @@ rel="stylesheet">
             Stories, worlds, and wandering thoughts
         </p>
 
-        <a class="book red" href="#">
-            📖 Stories
+        <div class="flourish">
+            ❦ ❦ ❦
+        </div>
+
+        <a class="book blue" href="#">
+            🗺️ Wayfinder's Table
         </a>
 
         <a class="book green" href="#">
-            🪶 Characters
+            🖋️ The Writing Desk
         </a>
 
-        <a class="book blue" href="#">
-            🗺️ Worldbuilding
-        </a>
-
-        <a class="book brown" href="#">
-            ☕ Blog
-        </a>
-
-        <a class="book purple" href="#">
-            📚 Archive
+        <a class="book red" href="#">
+            📜 Chronicler's Hearth
         </a>
 
         <a class="book gold" href="#">
-            ⭐ About
+            ⚒️ Idea Forge
+        </a>
+
+        <a class="book brown" href="#">
+            ☕ Beyond the Writing Desk
+        </a>
+
+        <a class="book purple" href="#">
+            🪶 Behind the Quill
         </a>
 
     </aside>
 
-    <!-- PARCHMENT -->
-
     <main class="parchment">
 
-        <h1>Welcome, Traveler</h1>
+        <h1>🗺️ Wayfinder's Table</h1>
 
-        <p>
-            Pull a chair up beside the fire and stay awhile.
-            Here you'll find stories, worldbuilding projects,
-            character notes, updates from my writing desk,
-            and whatever adventures happen to find their way
-            into these pages.
+        <p class="intro">
+            Welcome, traveler.
+            Spread across this table are stories completed,
+            stories still in the making, and ideas waiting
+            for their chance to become something more.
+            Choose a path and see where it leads.
         </p>
 
-        <div class="divider">❦ ❦ ❦</div>
+        <div class="divider">
+            ❦ ❦ ❦
+        </div>
 
         <section class="section">
 
-            <h2>Latest Updates</h2>
+            <h2>From the Writing Desk</h2>
+
+            <p>
+                Follow the progress of my primary projects,
+                chapter developments, and other works currently underway.
+            </p>
+
+            <p>
+                <strong>Current Project:</strong> Coming Soon
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Latest Announcements</h2>
 
             <ul>
-                <li>Added homepage layout.</li>
-                <li>Configured GitHub Pages.</li>
-                <li>Started building Chronicler's Corner.</li>
+                <li>Welcome to Chronicler's Corner.</li>
+                <li>The archive shelves are being stocked.</li>
+                <li>New stories and pages are on the way.</li>
             </ul>
 
         </section>
@@ -88,30 +337,21 @@ rel="stylesheet">
             <h2>Tentative Posting Schedule</h2>
 
             <ul>
-                <li>Monday • Writing Progress</li>
-                <li>Wednesday • Character Spotlight</li>
-                <li>Friday • Chapter Release</li>
-                <li>Weekend • Worldbuilding Notes</li>
+                <li>Monday • Writing Desk Updates</li>
+                <li>Wednesday • Idea Forge Additions</li>
+                <li>Friday • Story Progress</li>
+                <li>Weekend • Miscellaneous Posts</li>
             </ul>
-
-            <br>
-
-            <p>
-                Schedule may change due to life's unpredictability,
-                creative detours, or the occasional dragon attack.
-            </p>
 
         </section>
 
         <div class="footer">
-            © Chronicler's Corner
+            "Every tale begins with a single page."
         </div>
 
     </main>
 
-    <!-- RIGHT WOOD PANEL -->
-
-    <div class="wood-panel"></div>
+    <div class="right-panel"></div>
 
 </div>
 

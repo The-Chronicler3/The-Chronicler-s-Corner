@@ -1,345 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
 
-<title>Chronicler's Corner</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+    <title>Chronicler's Corner</title>
 
-<style>
+    <link rel="icon" href="favicon.svg">
 
-:root{
-    --walnut-dark:#2f1d14;
-    --walnut-mid:#4a2d20;
-    --walnut-light:#6a4329;
+    <link rel="stylesheet" href="style.css">
 
-    --parchment:#efe0b2;
-    --parchment-dark:#e3cf9d;
-
-    --ink:#3d2b1f;
-    --gold:#b28c52;
-}
-
-*{
-    box-sizing:border-box;
-    margin:0;
-    padding:0;
-}
-
-body{
-    min-height:100vh;
-
-    background:
-        linear-gradient(
-            90deg,
-            var(--walnut-dark) 0%,
-            var(--walnut-light) 10%,
-            var(--parchment) 10%,
-            var(--parchment) 90%,
-            var(--walnut-light) 90%,
-            var(--walnut-dark) 100%
-        );
-
-    font-family:'Crimson Text', serif;
-    color:var(--ink);
-}
-
-.page-wrapper{
-    display:flex;
-    min-height:100vh;
-}
-
-/* =======================
-   SIDEBAR
-   ======================= */
-
-.sidebar{
-    width:275px;
-
-    background:
-        repeating-linear-gradient(
-            90deg,
-            #4c2f22,
-            #5b3928 10px,
-            #402519 20px
-        );
-
-    border-right:4px solid #24140e;
-
-    padding:25px;
-}
-
-.site-title{
-    font-family:'Cinzel', serif;
-    font-size:2rem;
-    color:#f0dfb4;
-    text-align:center;
-    margin-bottom:.5rem;
-}
-
-.tagline{
-    text-align:center;
-    color:#dcc79a;
-    font-style:italic;
-    margin-bottom:30px;
-}
-
-/* BOOK LINKS */
-
-.bookshelf{
-    display:flex;
-    flex-direction:column;
-    gap:12px;
-}
-
-.book{
-    display:block;
-
-    text-decoration:none;
-
-    padding:14px;
-
-    border-radius:4px;
-
-    color:white;
-
-    font-weight:bold;
-
-    box-shadow:
-        inset -4px 0 rgba(0,0,0,.25),
-        2px 3px 6px rgba(0,0,0,.35);
-
-    transition:.25s;
-}
-
-.book:hover{
-    transform:translateX(8px);
-}
-
-.red{background:#854444;}
-.green{background:#486048;}
-.blue{background:#445d84;}
-.brown{background:#6d523b;}
-.purple{background:#5d4778;}
-.gold{background:#8a6d36;}
-
-/* =======================
-   MAIN CONTENT
-   ======================= */
-
-.content{
-
-    flex:1;
-
-    max-width:1000px;
-
-    margin:auto;
-
-    padding:40px;
-}
-
-.parchment{
-
-    background:
-        linear-gradient(
-            180deg,
-            #f2e5bf,
-            #ead8a8
-        );
-
-    border:4px solid #ceb37d;
-
-    border-radius:12px;
-
-    padding:40px;
-
-    box-shadow:
-        0 10px 25px rgba(0,0,0,.25);
-}
-
-h1,h2{
-    font-family:'Cinzel', serif;
-    color:#4b3325;
-}
-
-h1{
-    margin-bottom:15px;
-}
-
-.section{
-
-    background:rgba(255,255,255,.25);
-
-    border:1px solid rgba(95,70,40,.2);
-
-    padding:20px;
-
-    border-radius:10px;
-
-    margin-top:25px;
-}
-
-.section h2{
-    margin-bottom:15px;
-}
-
-.update{
-    margin-bottom:12px;
-}
-
-.schedule li{
-    margin-left:20px;
-    margin-bottom:8px;
-}
-
-.divider{
-    text-align:center;
-    font-size:1.4rem;
-    margin:20px 0;
-    color:#835b2d;
-}
-
-.footer{
-    text-align:center;
-    margin-top:30px;
-    color:#65462f;
-    font-style:italic;
-}
-
-/* =======================
-   MOBILE
-   ======================= */
-
-@media (max-width:900px){
-
-    .page-wrapper{
-        flex-direction:column;
-    }
-
-    .sidebar{
-        width:100%;
-        border-right:none;
-        border-bottom:4px solid #24140e;
-    }
-
-    .content{
-        padding:20px;
-    }
-
-    .parchment{
-        padding:25px;
-    }
-}
-
-</style>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600&display=swap"
+          rel="stylesheet">
 </head>
+
 <body>
 
-<div class="page-wrapper">
+<div class="wrapper">
 
-    <aside class="sidebar">
+    <nav class="sidebar">
 
-        <div class="site-title">
-            Chronicler's Corner
-        </div>
+        <h1>Chronicler's Corner</h1>
 
-        <div class="tagline">
+        <p class="tagline">
             Stories, worlds, and wandering thoughts
-        </div>
+        </p>
 
-        <nav class="bookshelf">
+        <a class="book red" href="stories.html">
+            📖 Stories
+        </a>
 
-            <a class="book red" href="stories.html">
-                📖 Stories
-            </a>
+        <a class="book green" href="characters.html">
+            🪶 Characters
+        </a>
 
-            <a class="book green" href="characters.html">
-                🪶 Characters
-            </a>
+        <a class="book blue" href="worldbuilding.html">
+            🗺️ Worldbuilding
+        </a>
 
-            <a class="book blue" href="worldbuilding.html">
-                🗺️ Worldbuilding
-            </a>
+        <a class="book brown" href="blog.html">
+            ☕ Blog
+        </a>
 
-            <a class="book brown" href="blog.html">
-                ☕ Blog
-            </a>
+        <a class="book purple" href="archive.html">
+            📚 Archive
+        </a>
 
-            <a class="book purple" href="archive.html">
-                📚 Archive
-            </a>
+        <a class="book gold" href="about.html">
+            ⭐ About
+        </a>
 
-            <a class="book gold" href="about.html">
-                ⭐ About
-            </a>
+    </nav>
 
-        </nav>
+    <main class="parchment">
 
-    </aside>
+        <h1>Welcome, Traveler</h1>
 
-    <main class="content">
+        <p>
+            Pull a chair up beside the fire and stay awhile.
+            Here you'll find stories, worldbuilding projects,
+            character notes, and updates from my writing desk.
+        </p>
 
-        <div class="parchment">
+        <section class="section">
 
-            <h1>Welcome to Chronicler's Corner</h1>
+            <h2>Latest Updates</h2>
 
-            <p>
-                Welcome, traveler. Pull a chair up beside the hearth,
-                pour yourself a cup of tea, and stay awhile.
-                This corner of the internet serves as my archive for stories,
-                characters, worldbuilding notes, and writing adventures.
-            </p>
+            <ul>
+                <li>Added homepage.</li>
+                <li>Configured GitHub Pages.</li>
+                <li>Started creating worldbuilding notes.</li>
+            </ul>
 
-            <div class="divider">❦ ❦ ❦</div>
+        </section>
 
-            <section class="section">
+        <section class="section">
 
-                <h2>Latest Updates</h2>
+            <h2>Posting Schedule</h2>
 
-                <div class="update">
-                    <strong>Dec 15:</strong>
-                    Drafted Chapter 12 outline.
-                </div>
+            <ul>
+                <li>Monday - Writing Update</li>
+                <li>Wednesday - Character Spotlight</li>
+                <li>Friday - New Content</li>
+            </ul>
 
-                <div class="update">
-                    <strong>Dec 10:</strong>
-                    Added new character profiles.
-                </div>
-
-                <div class="update">
-                    <strong>Dec 5:</strong>
-                    Updated worldbuilding notes.
-                </div>
-
-            </section>
-
-            <section class="section">
-
-                <h2>Tentative Posting Schedule</h2>
-
-                <ul class="schedule">
-                    <li>Monday • Writing Progress Update</li>
-                    <li>Wednesday • Character Spotlight</li>
-                    <li>Friday • Chapter Release</li>
-                    <li>Weekend • Worldbuilding & Extras</li>
-                </ul>
-
-                <br>
-
-                <p>
-                    Schedule may shift due to real life,
-                    creative tangents, or the occasional dragon attack.
-                </p>
-
-            </section>
-
-            <div class="footer">
-                © 2026 Chronicler's Corner
-            </div>
-
-        </div>
+        </section>
 
     </main>
 

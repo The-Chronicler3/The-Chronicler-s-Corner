@@ -1,18 +1,10 @@
 body{
     margin:0;
+    min-height:100vh;
 
     font-family:'Crimson Text',serif;
 
-    background:
-        linear-gradient(
-            90deg,
-            #3f2417 0%,
-            #6a4329 12%,
-            #efe0b2 12%,
-            #efe0b2 88%,
-            #6a4329 88%,
-            #3f2417 100%
-        );
+    background:#2f1d14;
 }
 
 .wrapper{
@@ -20,7 +12,10 @@ body{
     min-height:100vh;
 }
 
+/* LEFT BOOKSHELF */
+
 .sidebar{
+
     width:260px;
 
     padding:25px;
@@ -34,79 +29,171 @@ body{
             #5b3924 10px,
             #412418 20px
         );
+
+    border-right:4px solid #24140e;
 }
 
 .sidebar h1{
-    font-family:'Cinzel',serif;
+
     margin-top:0;
+
+    font-family:'Cinzel',serif;
+
+    color:#f5e8c8;
 }
 
 .tagline{
+
     font-style:italic;
+
     margin-bottom:25px;
+
+    color:#dcc79a;
 }
 
+/* BOOK SPINES */
+
 .book{
+
     display:block;
 
     text-decoration:none;
 
     color:white;
 
-    margin-bottom:10px;
-
     padding:12px;
+
+    margin-bottom:12px;
 
     border-radius:4px;
 
     font-weight:bold;
 
-    transition:.3s;
+    box-shadow:
+        inset -4px 0 rgba(0,0,0,.25),
+        2px 3px 6px rgba(0,0,0,.35);
+
+    transition:.25s;
 }
 
 .book:hover{
-    transform:translateX(5px);
+
+    transform:translateX(6px);
 }
 
-.red{background:#884444;}
-.green{background:#496549;}
-.blue{background:#4b6485;}
-.brown{background:#725336;}
-.purple{background:#684a82;}
+.red{background:#8a4747;}
+.green{background:#4b684b;}
+.blue{background:#4f6788;}
+.brown{background:#75553b;}
+.purple{background:#6d4a85;}
 .gold{background:#9b7b39;}
 
+/* PARCHMENT */
+
 .parchment{
+
     flex:1;
+
+    max-width:1000px;
 
     padding:40px;
 
     background:
         linear-gradient(
             180deg,
-            #f2e3b6,
-            #e8d29c
+            #f2e5bf,
+            #ead7a6
         );
 
     color:#3f2c18;
+
+    box-shadow:
+        0 0 20px rgba(0,0,0,.25);
 }
 
 .parchment h1,
 .parchment h2{
+
     font-family:'Cinzel',serif;
 }
 
+.divider{
+
+    text-align:center;
+
+    margin:25px 0;
+
+    font-size:1.4rem;
+
+    color:#8a6534;
+}
+
 .section{
+
     margin-top:25px;
 
     padding:20px;
 
-    border:1px solid #caa96a;
+    border-radius:8px;
+
+    border:1px solid #c8aa72;
 
     background:rgba(255,255,255,.2);
-
-    border-radius:8px;
 }
 
-ul li{
+.section li{
+
     margin-bottom:8px;
+}
+
+.footer{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    font-style:italic;
+}
+
+/* RIGHT WOOD PANEL */
+
+.wood-panel{
+
+    width:140px;
+
+    background:
+        repeating-linear-gradient(
+            90deg,
+            #412418,
+            #5b3924 8px,
+            #70442b 16px,
+            #412418 24px
+        );
+
+    border-left:4px solid #24140e;
+
+    box-shadow:
+        inset 8px 0px 12px rgba(0,0,0,.25);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .wrapper{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        border-right:none;
+    }
+
+    .wood-panel{
+        display:none;
+    }
+
+    .parchment{
+        max-width:none;
+    }
 }

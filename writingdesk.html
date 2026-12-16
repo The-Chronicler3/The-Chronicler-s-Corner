@@ -1,23 +1,277 @@
-<h1>🖋️ The Writing Desk</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<p>
-Here you'll find updates on my primary writing projects,
-chapter progress, development notes, and milestones.
-</p>
+<title>The Writing Desk | Chronicler's Corner</title>
 
-<section class="section">
-    <h2>Current Project</h2>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
 
-    <p>
-    Information about the current book or series will go here.
-    </p>
-</section>
+<style>
 
-<section class="section">
-    <h2>Recent Progress</h2>
+:root{
+    --wood-dark:#3b2418;
+    --wood-mid:#5b3924;
+    --wood-light:#71482d;
 
-    <ul>
-        <li>Progress update placeholder.</li>
-        <li>Chapter milestone placeholder.</li>
-    </ul>
-</section>
+    --paper-light:#f4e6bf;
+    --paper-dark:#ead39d;
+
+    --ink:#3d2b1f;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:var(--wood-dark);
+    font-family:'Crimson Text', serif;
+}
+
+.layout{
+    display:grid;
+    grid-template-columns:250px minmax(0,900px) 150px;
+    justify-content:center;
+    min-height:100vh;
+}
+
+.sidebar{
+    padding:25px;
+
+    background:
+    repeating-linear-gradient(
+        90deg,
+        var(--wood-dark),
+        var(--wood-mid) 10px,
+        var(--wood-light) 20px
+    );
+
+    border-right:4px solid #24140d;
+
+    color:#f0e0bd;
+}
+
+.sidebar h1{
+    font-family:'Cinzel', serif;
+    text-align:center;
+    margin-top:0;
+}
+
+.tagline{
+    text-align:center;
+    font-style:italic;
+    margin-bottom:20px;
+}
+
+.flourish{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.book{
+    display:block;
+
+    padding:12px;
+
+    margin-bottom:12px;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:bold;
+
+    border-radius:4px;
+
+    box-shadow:
+    inset -5px 0 rgba(0,0,0,.25),
+    2px 3px 8px rgba(0,0,0,.35);
+
+    transition:.25s;
+}
+
+.book:hover{
+    transform:translateX(6px);
+}
+
+.blue{background:#46648a;}
+.green{background:#4e6e49;}
+.red{background:#874646;}
+.gold{background:#9b7b39;}
+.brown{background:#77553a;}
+.purple{background:#6a4b82;}
+
+.parchment{
+    background:
+    linear-gradient(
+        180deg,
+        var(--paper-light),
+        var(--paper-dark)
+    );
+
+    padding:50px;
+
+    color:var(--ink);
+}
+
+.parchment h1,
+.parchment h2{
+    font-family:'Cinzel', serif;
+}
+
+.section{
+    margin-top:25px;
+
+    padding:20px;
+
+    border-radius:8px;
+
+    border:1px solid #c9ab6e;
+
+    background:rgba(255,255,255,.18);
+}
+
+.footer{
+    margin-top:40px;
+    text-align:center;
+    font-style:italic;
+}
+
+.right-panel{
+    background:
+    repeating-linear-gradient(
+        90deg,
+        var(--wood-dark),
+        var(--wood-mid) 10px,
+        var(--wood-light) 20px
+    );
+
+    border-left:4px solid #24140d;
+}
+
+@media(max-width:900px){
+
+    .layout{
+        display:block;
+    }
+
+    .right-panel{
+        display:none;
+    }
+
+    .sidebar{
+        border-right:none;
+        border-bottom:4px solid #24140d;
+    }
+
+    .parchment{
+        padding:25px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+
+        <h1>Chronicler's Corner</h1>
+
+        <p class="tagline">
+            Stories, worlds, and wandering thoughts
+        </p>
+
+        <div class="flourish">
+            ❦ ❦ ❦
+        </div>
+
+        <a class="book blue" href="index.html">
+            🗺️ Wayfinder's Table
+        </a>
+
+        <a class="book green" href="writingdesk.html">
+            🖋️ The Writing Desk
+        </a>
+
+        <a class="book red" href="hearth.html">
+            📜 Chronicler's Hearth
+        </a>
+
+        <a class="book gold" href="ideaforge.html">
+            ⚒️ Idea Forge
+        </a>
+
+        <a class="book brown" href="beyond.html">
+            ☕ Beyond the Writing Desk
+        </a>
+
+        <a class="book purple" href="about.html">
+            🪶 Behind the Quill
+        </a>
+
+    </aside>
+
+    <main class="parchment">
+
+        <h1>🖋️ The Writing Desk</h1>
+
+        <p>
+            Welcome to my workspace. Here you'll find updates on
+            current projects, chapter progress, milestones,
+            and notes from works still taking shape.
+        </p>
+
+        <section class="section">
+
+            <h2>Current Project</h2>
+
+            <p>
+                Add information about your current novel, series,
+                or major writing project here.
+            </p>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Latest Progress</h2>
+
+            <ul>
+                <li>Project setup completed.</li>
+                <li>Website launched.</li>
+                <li>Future updates will appear here.</li>
+            </ul>
+
+        </section>
+
+        <section class="section">
+
+            <h2>Goals Ahead</h2>
+
+            <ul>
+                <li>Complete current chapter.</li>
+                <li>Revise existing drafts.</li>
+                <li>Expand worldbuilding notes.</li>
+            </ul>
+
+        </section>
+
+        <div class="footer">
+            Every finished story once began as a blank page.
+        </div>
+
+    </main>
+
+    <div class="right-panel"></div>
+
+</div>
+
+</body>
+</html>
